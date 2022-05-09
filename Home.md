@@ -1,4 +1,4 @@
-# ##  Module 02: Footprinting and Reconnaissance
+# Module 02: Footprinting and Reconnaissance
 ## Atelier 1 : Effectuez une empreinte via les moteurs de recherche 
 ### Tâche 1 : Recueillir des informations à l'aide des techniques avancées de piratage de Google
 Le piratage Google avancé fait référence à l'art de créer des requêtes complexes sur les moteurs de recherche en utilisant des opérateurs Google avancés pour extraire des informations sensibles ou cachées sur une entreprise cible à partir des résultats de recherche Google. Cela peut fournir des informations sur les sites Web vulnérables à l'exploitation. 
@@ -52,3 +52,11 @@ Ici, nous rechercherons des informations sur tout appareil IoT vulnérable dans 
 https://www.shodan.io/
 
 ## Atelier 2 : Réaliser une empreinte via des services Web
+### Tâche 1 : Trouver les domaines et sous-domaines de l'entreprise à l'aide de Netcraft
+Les domaines et sous-domaines font partie de l'infrastructure réseau critique de toute organisation. Les domaines de premier niveau (TLD) et les sous-domaines d'une entreprise peuvent fournir de nombreuses informations utiles telles que l'historique de l'organisation, les services et produits, et les informations de contact. Un site Web public est conçu pour montrer la présence d'une organisation sur Internet et est accessible gratuitement.
+
+Ici, nous allons extraire les domaines et sous-domaines de l'entreprise à l'aide du service Web Netcraft. 
+
+https://www.netcraft.com  
+
+Vous pouvez également utiliser des outils tels que Sublist3r (https://www.kali.org/tools/sublist3r/), Pentest-Tools Find Subdomains (https://pentest-tools.com), etc. pour identifier les domaines et sous-domaines de tout site Web cible. 
