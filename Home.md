@@ -32,8 +32,11 @@ Les moteurs de recherche vidéo sont des moteurs de recherche basés sur Interne
 
 Ici, nous effectuerons une recherche vidéo avancée et une recherche d'image inversée à l'aide du moteur de recherche YouTube et de l'outil d'analyse vidéo Youtube DataViewer. 
 [https://citizenevidence.amnestyusa.org/](Youtube DataViewer)
+
 [https://tineye.com/](Reverse Image Search)
+
 [https://images.search.yahoo.com/](Yahoo Image Search)
+
 [https://video.search.yahoo.com](Yahoo Video Search)
 [https://video.google.com](Google videos)
 [https://www.videoreverser.com/](VideoReverser.com )
