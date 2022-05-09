@@ -1,5 +1,5 @@
-# Welcome to the ceh-pratical wiki!
-##  Module 02: Footprinting and Reconnaissance
+# ##  Module 02: Footprinting and Reconnaissance
+## Atelier 1 : Effectuez une empreinte via les moteurs de recherche 
 ### Tâche 1 : Recueillir des informations à l'aide des techniques avancées de piratage de Google
 Le piratage Google avancé fait référence à l'art de créer des requêtes complexes sur les moteurs de recherche en utilisant des opérateurs Google avancés pour extraire des informations sensibles ou cachées sur une entreprise cible à partir des résultats de recherche Google. Cela peut fournir des informations sur les sites Web vulnérables à l'exploitation. 
 
@@ -39,3 +39,16 @@ Ici, nous effectuerons une recherche vidéo avancée et une recherche d'image in
 * https://video.google.com (Google videos)
 * https://www.videoreverser.com/ (VideoReverser.com )
 
+### Tâche 3 : recueillir des informations à partir des moteurs de recherche FTP
+Les moteurs de recherche FTP (File Transfer Protocol) sont utilisés pour rechercher des fichiers situés sur les serveurs FTP ; ces fichiers peuvent contenir des informations précieuses sur l'organisation cible. De nombreuses industries, institutions, entreprises et universités utilisent des serveurs FTP pour conserver des archives de fichiers volumineux et d'autres logiciels partagés entre leurs employés. Les moteurs de recherche FTP fournissent des informations sur les fichiers et répertoires critiques, y compris des informations précieuses telles que les stratégies commerciales, les documents fiscaux, les dossiers personnels des employés, les dossiers financiers, les logiciels sous licence et d'autres informations confidentielles.
+
+Ici, nous utiliserons le moteur de recherche FTP de l'indexeur FTP NAPALM pour extraire des informations FTP critiques sur l'organisation cible. 
+https://www.searchftps.net/ (FTP Indexer)
+### Tâche 4 : recueillir des informations à partir des moteurs de recherche IoT
+Les moteurs de recherche IoT parcourent Internet à la recherche d'appareils IoT accessibles au public. Ces moteurs de recherche fournissent des informations cruciales, y compris le contrôle des systèmes SCADA (Supervisory Control and Data Acquisition), des systèmes de contrôle du trafic, des appareils électroménagers connectés à Internet, des appareils industriels, des caméras de vidéosurveillance, etc.
+
+Ici, nous rechercherons des informations sur tout appareil IoT vulnérable dans l'organisation cible à l'aide du moteur de recherche Shodan IoT.
+ 
+https://www.shodan.io/
+
+## Atelier 2 : Réaliser une empreinte via des services Web
