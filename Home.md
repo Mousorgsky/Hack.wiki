@@ -60,3 +60,34 @@ Ici, nous allons extraire les domaines et sous-domaines de l'entreprise à l'aid
 https://www.netcraft.com  
 
 Vous pouvez également utiliser des outils tels que Sublist3r (https://www.kali.org/tools/sublist3r/), Pentest-Tools Find Subdomains (https://pentest-tools.com), etc. pour identifier les domaines et sous-domaines de tout site Web cible. 
+
+### Tâche 2 : Recueillir des informations personnelles à l'aide du service de recherche de personnes en ligne PeekYou
+Les services de recherche de personnes en ligne, également appelés sites Web d'archives publiques, sont utilisés par de nombreuses personnes pour trouver des informations personnelles sur d'autres personnes ; ces services fournissent des noms, adresses, coordonnées, date de naissance, photographies, vidéos, profession, détails sur la famille et les amis, profils de réseaux sociaux, informations sur la propriété et antécédents facultatifs sur les vérifications judiciaires.
+
+Ici, nous recueillerons des informations sur une personne de l'organisation cible en effectuant une recherche de personnes à l'aide du service de recherche de personnes en ligne PeekYou. 
+
+https://www.peekyou.com
+
+Vous pouvez également utiliser pipl (https://pipl.com), Intelius (https://www.intelius.com), BeenVerified (https://www.beenverified.com), etc., qui sont des services de recherche de personnes pour recueillir des renseignements personnels sur les employés clés de l'organisation cible.
+
+### Tâche 3 : Rassemblez une liste de diffusion à l'aide de theHarvester 
+Les e-mails sont des sources de messagerie cruciales pour l'échange d'informations. L'identifiant de messagerie est considéré par la plupart des gens comme l'identification personnelle des employés ou des organisations. Ainsi, la collecte des identifiants de messagerie du personnel critique est l'une des tâches clés des pirates éthiques.
+
+Ici, nous rassemblerons la liste des identifiants de messagerie liés à une organisation cible à l'aide de l'outil Harvester.
+
+theHarvester : Cet outil rassemble les e-mails, les sous-domaines, les hôtes, les noms des employés, les ports ouverts et les bannières de différentes sources publiques telles que les moteurs de recherche, les serveurs de clés PGP et la base de données informatique SHODAN, et utilise Google, Bing, SHODAN, etc. pour extraire des informations précieuses du domaine cible. Cet outil est destiné à aider les pirates éthiques et les pentester dans les premières étapes de l'évaluation de la sécurité à comprendre l'empreinte de l'organisation sur Internet. Il est également utile pour quiconque souhaite savoir quelles informations organisationnelles sont visibles pour un attaquant. 
+
+* https://www.kali.org/tools/theharvester/
+* https://github.com/laramies/theHarvester
+
+### Tâche 4 : Recueillir des informations à l'aide de la recherche Web profonde et sombre
+Le Web profond se compose de pages Web et de contenus qui sont masqués et non indexés et qui ne peuvent pas être localisés à l'aide d'un navigateur Web et de moteurs de recherche traditionnels. Il est accessible par des moteurs de recherche tels que Tor Browser et The WWW Virtual Library. Le dark web ou dark net est un sous-ensemble du deep web, où n'importe qui peut naviguer de manière anonyme sans être tracé. La recherche sur le Web profond et sombre peut fournir des informations critiques telles que les détails de la carte de crédit, les informations sur les passeports, les détails de la carte d'identité, les dossiers médicaux, les comptes de médias sociaux, les numéros de sécurité sociale (SSN), etc. 
+
+https://www.torproject.org/
+http://www.vlib.org/
+
+*     The Hidden Wiki est un site oignon qui fonctionne comme un service Wikipédia de sites Web cachés. (http://zqktlwi4fecvo6ri.onion/wiki/index.php/Main_Page)
+
+*     FakeID est un site oignon pour créer de faux passeports (http://fakeidskhfik46ux.onion/)
+
+*     Le Paypal Cent est un site oignon qui vend des comptes PayPal avec de bons soldes (http://nare7pqnmnojs2pg.onion/) 
