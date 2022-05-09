@@ -31,4 +31,10 @@ Le piratage Google avancé fait référence à l'art de créer des requêtes com
 Les moteurs de recherche vidéo sont des moteurs de recherche basés sur Internet qui parcourent le Web à la recherche de contenu vidéo. Ces moteurs de recherche fournissent soit la fonctionnalité de téléchargement et d'hébergement du contenu vidéo sur leurs propres serveurs Web, soit ils peuvent analyser le contenu vidéo, qui est hébergé en externe.
 
 Ici, nous effectuerons une recherche vidéo avancée et une recherche d'image inversée à l'aide du moteur de recherche YouTube et de l'outil d'analyse vidéo Youtube DataViewer. 
+[https://citizenevidence.amnestyusa.org/](Youtube DataViewer)
+[https://tineye.com/](Reverse Image Search)
+[https://images.search.yahoo.com/](Yahoo Image Search)
+[https://video.search.yahoo.com](Yahoo Video Search)
+[https://video.google.com](Google videos)
+[https://www.videoreverser.com/](VideoReverser.com )
 
