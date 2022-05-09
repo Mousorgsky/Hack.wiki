@@ -1,6 +1,8 @@
 # Welcome to the ceh-pratical wiki!
 ##  Module 02: Footprinting and Reconnaissance
 ### Tâche 1 : Recueillir des informations à l'aide des techniques avancées de piratage de Google
+Le piratage Google avancé fait référence à l'art de créer des requêtes complexes sur les moteurs de recherche en utilisant des opérateurs Google avancés pour extraire des informations sensibles ou cachées sur une entreprise cible à partir des résultats de recherche Google. Cela peut fournir des informations sur les sites Web vulnérables à l'exploitation. 
+
 **intitle:login site:eccouncil.org** : Cette commande de recherche utilise intitle et site de Google, qui limitent les résultats aux pages du eccouncil.org contenant les  pages de connexion (login).
 
 **EC-Council filetype:pdf** :Ici, le type de fichier pdf est recherché pour l'organisation cible EC-Council.
@@ -25,4 +27,8 @@
 
 **emplacement** : Cet opérateur trouve des informations pour un emplacement spécifique. [emplacement : EC-Council] : la requête vous donne des résultats basés sur le terme EC-Council 
 
+### Tâche 2 : recueillir des informations à partir des moteurs de recherche vidéo
+Les moteurs de recherche vidéo sont des moteurs de recherche basés sur Internet qui parcourent le Web à la recherche de contenu vidéo. Ces moteurs de recherche fournissent soit la fonctionnalité de téléchargement et d'hébergement du contenu vidéo sur leurs propres serveurs Web, soit ils peuvent analyser le contenu vidéo, qui est hébergé en externe.
+
+Ici, nous effectuerons une recherche vidéo avancée et une recherche d'image inversée à l'aide du moteur de recherche YouTube et de l'outil d'analyse vidéo Youtube DataViewer. 
 
