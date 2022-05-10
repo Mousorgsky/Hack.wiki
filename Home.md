@@ -179,3 +179,4 @@ Ici, nous rassemblerons des informations sur la cible en effectuant une recherch
 https://whois.domaintools.com/
 
 Vous pouvez également utiliser d'autres outils de recherche Whois tels que SmartWhois (https://www.tamos.com), Batch IP Converter (http://www.sabsoft.com), etc. pour extraire des informations Whois cibles supplémentaires.
+## Atelier 7 : effectuer une empreinte DNS 
