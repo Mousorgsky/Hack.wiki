@@ -176,3 +176,6 @@ Vous pouvez également utiliser des outils de suivi des e-mails tels qu'Infoga (
 Au cours du processus d'empreinte, il est important de collecter des informations sur l'adresse IP cible et le domaine obtenus lors des étapes précédentes de collecte d'informations. En tant que hacker éthique professionnel ou testeur d'intrusion, vous devriez être en mesure d'effectuer une empreinte Whois sur la cible ; cette méthode fournit des informations sur le domaine cible telles que le propriétaire, son bureau d'enregistrement, les détails d'enregistrement, le serveur de noms, les informations de contact, etc. À l'aide de ces informations, vous pouvez créer une carte du réseau de l'organisation, effectuer des attaques d'ingénierie sociale et obtenir des détails internes du réseau.
 ### Tâche 1 : effectuer une recherche Whois à l'aide de DomainTools
 Ici, nous rassemblerons des informations sur la cible en effectuant une recherche Whois à l'aide de DomainTools. 
+https://whois.domaintools.com/
+
+Vous pouvez également utiliser d'autres outils de recherche Whois tels que SmartWhois (https://www.tamos.com), Batch IP Converter (http://www.sabsoft.com), etc. pour extraire des informations Whois cibles supplémentaires.
