@@ -107,4 +107,72 @@ En tant que hacker éthique professionnel, lors de la collecte d'informations, v
 LinkedIn est un site de réseautage social pour les professionnels de l'industrie. Il relie les ressources humaines du monde pour favoriser la productivité et le succès. Le site contient des informations personnelles telles que le nom, le poste, le nom de l'organisation, l'emplacement actuel, les diplômes, etc.
 
 Ici, nous allons recueillir des informations sur les employés (nom et fonction) d'une organisation cible qui sont disponibles sur LinkedIn à l'aide de l'outil Harvester. 
+
 ` theHarvester -d eccouncil -l 200 -b linkedin `
+### Tâche 2 : Recueillir des informations personnelles sur divers sites de réseaux sociaux à l'aide de Sherlock 
+
+Sherlock est un outil basé sur python qui est utilisé pour recueillir des informations sur une personne cible sur divers sites de réseaux sociaux. Sherlock recherche un grand nombre de sites de réseaux sociaux pour un utilisateur cible donné, localise la personne et affiche les résultats avec l'URL complète liée à la personne cible.
+
+https://github.com/sherlock-project/sherlock 
+Vous pouvez également utiliser des outils tels que Social Searcher (https://www.social-searcher.com), UserRecon (https://github.com/vijaysahuofficial/UserReCon), etc. pour recueillir des informations supplémentaires relatives à l'entreprise cible et à ses employés à partir des réseaux sociaux. sites de mise en réseau. 
+
+### Tâche 3 : Recueillir des informations à l'aide de Followerwonk 
+Followerwonk est un outil en ligne qui vous aide à explorer et à développer votre graphe social, en approfondissant les analyses de Twitter ; par exemple, Qui sont vos abonnés ? Où sont-ils situés ? Quand tweetent-ils ? Cela peut être utilisé pour recueillir des informations Twitter sur n'importe quelle organisation ou individu cible.
+
+https://followerwonk.com/analyze 💯 
+Vous pouvez également utiliser Hootsuite (https://hootsuite.com), Sysomos (https://www.sysomos.com), etc. pour recueillir des informations supplémentaires relatives à l'entreprise cible et à ses employés à partir des sites de réseaux sociaux. 
+
+## Atelier 4 : Réaliser une empreinte de site Web 
+### Tâche 1 : recueillir des informations sur un site Web cible à l'aide de l'utilitaire de ligne de commande Ping 
+Ping est un utilitaire d'administration réseau utilisé pour tester l'accessibilité d'un hôte sur un réseau IP et mesurer le temps d'aller-retour pour les messages envoyés de l'hôte d'origine à un ordinateur de destination. La commande ping envoie une demande d'écho ICMP à l'hôte cible et attend une réponse ICMP. Au cours de ce processus de demande-réponse, ping mesure le temps entre la transmission et la réception, appelé temps d'aller-retour, et enregistre toute perte de paquets. La commande ping aide à obtenir des informations sur le domaine et l'adresse IP du site Web cible. 
+
+https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ping 
+
+### Tâche 2 : recueillir des informations sur un site Web cible à l'aide de Central Ops
+CentralOps (centralops.net) est un scanner de réseau en ligne gratuit qui examine les domaines et les adresses IP, les enregistrements DNS, traceroute, nslookup, les recherches whois, etc. 
+
+https://centralops.net/co/
+
+### Tâche 3 : Extraire les données d'une entreprise à l'aide de Web Data Extractor 
+L'extraction de données Web est le processus d'extraction de données à partir de pages Web disponibles sur le site Web de l'entreprise. Les données d'une entreprise telles que les coordonnées (e-mail, téléphone et fax), les URL, les balises méta (titre, description, mot-clé) pour la promotion du site Web, les annuaires, la recherche sur le Web, etc. sont des sources d'informations importantes pour un pirate éthique. Les araignées Web (également appelées robot d'indexation Web ou robot Web) telles que Web Data Extractor effectuent des recherches automatisées sur le site Web cible et extraient les informations spécifiées du site Web cible.
+
+Ici, nous allons collecter les données de l'entreprise cible à l'aide de l'outil Web Data Extractor.
+
+http://www.webextractor.com/ 👍 
+
+Vous pouvez également utiliser d'autres araignées Web telles que ParseHub (https://www.parsehub.com), SpiderFoot (https://www.spiderfoot.net), etc. pour extraire les données de l'organisation cible.
+### Tâche 4 : Mettre en miroir un site Web cible à l'aide de HTTrack Web Site Copier 
+La mise en miroir de sites Web est le processus de création d'une réplique ou d'un clone du site Web d'origine. cette mise en miroir du site Web vous aide à bien empreinter le site Web sur votre système local et vous permet de télécharger un site Web dans un répertoire local, d'analyser tous les répertoires, HTML, images, flash, vidéos et autres fichiers du serveur sur votre ordinateur.
+
+Vous pouvez dupliquer des sites Web à l'aide d'outils de mise en miroir de sites Web tels que HTTrack Web Site Copier. HTTrack est un utilitaire de navigateur hors ligne qui télécharge un site Web depuis Internet vers un répertoire local, crée tous les répertoires de manière récursive et transfère le code HTML, les images et d'autres fichiers du serveur Web vers un autre ordinateur.
+
+Ici, nous utiliserons l'outil HTTrack Web Site Copier pour refléter l'intégralité du site Web de l'organisation cible, le stocker sur le lecteur système local et parcourir le site Web local pour identifier les exploits et les vulnérabilités possibles. 
+
+https://www.httrack.com/page/1/fr/index.html
+
+### Tâche 5 : Rassembler une liste de mots à partir du site Web cible à l'aide de CeWL
+Les mots disponibles sur le site Web cible peuvent révéler des informations critiques qui peuvent aider à effectuer une exploitation ultérieure. CeWL est une application ruby ​​qui est utilisée pour explorer une URL cible donnée à une profondeur spécifiée, éventuellement en suivant des liens externes, et renvoie une liste de mots uniques qui peuvent être utilisés pour déchiffrer les mots de passe.
+
+* https://www.kali.org/tools/cewl/
+* https://github.com/digininja/CeWL
+
+* `cewl -d 2 -m 5 www.certifiedhacker.com`
+* `cewl -w wordlist.txt -d 2 -m 5 www.certifiedhacker.com`
+-d représente la profondeur pour parcourir le site Web (ici, 2 ) et -m représente la longueur minimale des mots (ici, 5 ).
+-w - Ecrit la sortie dans le fichier (ici, wordlist.txt )
+## Atelier 5 : Réaliser l'empreinte des e-mails 
+En tant que hacker éthique professionnel, vous devez être en mesure de suivre les e-mails d'individus (employés) d'une organisation cible pour collecter des informations critiques qui peuvent aider à élaborer une stratégie de piratage efficace. Le suivi des e-mails vous permet de collecter des informations telles que les adresses IP, les serveurs de messagerie, les détails du système d'exploitation, la géolocalisation, les informations sur les fournisseurs de services impliqués dans l'envoi du courrier, etc. En utilisant ces informations, vous pouvez effectuer de l'ingénierie sociale et d'autres attaques avancées.
+
+### Tâche 1 : recueillir des informations sur une cible en suivant les e-mails à l'aide d'eMailTrackerPro
+L'en-tête de l'e-mail est un élément crucial de tout e-mail et il est considéré comme une excellente source d'informations pour tout pirate éthique lançant des attaques contre une cible. Un en-tête de courrier électronique contient les détails de l'expéditeur, les informations de routage, le schéma d'adressage, la date, le sujet, le destinataire, etc. De plus, l'en-tête de courrier électronique aide les pirates éthiques à tracer le chemin de routage emprunté par un courrier électronique avant de le remettre au destinataire.
+
+Ici, nous allons recueillir des informations en analysant l'en-tête de l'e-mail à l'aide de eMailTrackerPro. 
+
+http://www.emailtrackerpro.com/
+
+Vous pouvez également utiliser des outils de suivi des e-mails tels qu'Infoga (https://github.com/m4ll0k/Infoga), Mailtrack (https://mailtrack.io), etc. pour suivre un e-mail et extraire des informations cibles telles que l'identité de l'expéditeur, le serveur de messagerie, le nom de l'expéditeur. Adresse IP, emplacement, etc.
+
+## Atelier 6 : Effectuez une empreinte Whois
+Au cours du processus d'empreinte, il est important de collecter des informations sur l'adresse IP cible et le domaine obtenus lors des étapes précédentes de collecte d'informations. En tant que hacker éthique professionnel ou testeur d'intrusion, vous devriez être en mesure d'effectuer une empreinte Whois sur la cible ; cette méthode fournit des informations sur le domaine cible telles que le propriétaire, son bureau d'enregistrement, les détails d'enregistrement, le serveur de noms, les informations de contact, etc. À l'aide de ces informations, vous pouvez créer une carte du réseau de l'organisation, effectuer des attaques d'ingénierie sociale et obtenir des détails internes du réseau.
+### Tâche 1 : effectuer une recherche Whois à l'aide de DomainTools
+Ici, nous rassemblerons des informations sur la cible en effectuant une recherche Whois à l'aide de DomainTools. 
