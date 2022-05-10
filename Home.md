@@ -91,3 +91,20 @@ http://www.vlib.org/
 *     FakeID est un site oignon pour créer de faux passeports (http://fakeidskhfik46ux.onion/)
 
 *     Le Paypal Cent est un site oignon qui vend des comptes PayPal avec de bons soldes (http://nare7pqnmnojs2pg.onion/) 
+
+Vous pouvez également utiliser des outils tels que ExoneraTor (https://metrics.torproject.org), le moteur de recherche OnionLand (https://onionlandsearchengine.com), etc. pour effectuer une navigation Web profonde et sombre. 
+
+### Tâche 5 : Déterminer le système d'exploitation cible via l'empreinte passive 
+Les informations sur le système d'exploitation sont cruciales pour tout pirate éthique. Les pirates éthiques peuvent acquérir des détails sur le système d'exploitation exécuté sur la machine cible en exécutant diverses techniques d'empreinte passive.
+
+Ici, nous allons collecter des informations sur le système d'exploitation cible via une empreinte passive à l'aide du service Web Censys. 
+
+https://censys.io/domain?q=
+## Atelier 3 Effectuez une empreinte via des sites de réseaux sociaux 
+En tant que hacker éthique professionnel, lors de la collecte d'informations, vous devez collecter des informations personnelles sur les employés occupant des postes critiques dans l'organisation cible. par exemple, le responsable de la sécurité de l'information, l'architecte de la sécurité ou l'administrateur réseau. En faisant une empreinte via les sites de réseaux sociaux, vous pouvez extraire des informations personnelles telles que le nom, le poste, le nom de l'organisation, l'emplacement actuel et les diplômes. De plus, vous pouvez trouver des informations professionnelles telles que l'entreprise ou l'entreprise, l'emplacement actuel, le numéro de téléphone, l'identifiant de messagerie, les photos, les vidéos, etc. Les informations recueillies peuvent être utiles pour effectuer de l'ingénierie sociale et d'autres types d'attaques avancées.
+
+### Tâche 1 : Recueillir les informations sur les employés de LinkedIn à l'aide de theHarvester 
+LinkedIn est un site de réseautage social pour les professionnels de l'industrie. Il relie les ressources humaines du monde pour favoriser la productivité et le succès. Le site contient des informations personnelles telles que le nom, le poste, le nom de l'organisation, l'emplacement actuel, les diplômes, etc.
+
+Ici, nous allons recueillir des informations sur les employés (nom et fonction) d'une organisation cible qui sont disponibles sur LinkedIn à l'aide de l'outil Harvester. 
+` theHarvester -d eccouncil -l 200 -b linkedin `
