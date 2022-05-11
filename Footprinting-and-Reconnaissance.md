@@ -1,4 +1,4 @@
-# Module 02: Footprinting and Reconnaissance
+
 ## Atelier 1 : Effectuez une empreinte via les moteurs de recherche 
 ### Tâche 1 : Recueillir des informations à l'aide des techniques avancées de piratage de Google
 Le piratage Google avancé fait référence à l'art de créer des requêtes complexes sur les moteurs de recherche en utilisant des opérateurs Google avancés pour extraire des informations sensibles ou cachées sur une entreprise cible à partir des résultats de recherche Google. Cela peut fournir des informations sur les sites Web vulnérables à l'exploitation. 
