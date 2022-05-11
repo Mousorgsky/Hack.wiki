@@ -180,3 +180,97 @@ https://whois.domaintools.com/
 
 Vous pouvez également utiliser d'autres outils de recherche Whois tels que SmartWhois (https://www.tamos.com), Batch IP Converter (http://www.sabsoft.com), etc. pour extraire des informations Whois cibles supplémentaires.
 ## Atelier 7 : effectuer une empreinte DNS 
+En tant que hacker éthique professionnel, vous devez rassembler les informations DNS d'un domaine cible obtenues lors des étapes précédentes. Vous devez effectuer une empreinte DNS pour collecter des informations sur les serveurs DNS, les enregistrements DNS et les types de serveurs utilisés par l'organisation cible. Les données de zone DNS incluent les noms de domaine DNS, les noms d'ordinateur, les adresses IP, les serveurs de messagerie de domaine, les enregistrements de service et bien plus encore sur un réseau cible.
+
+À l'aide de ces informations, vous pouvez déterminer les principaux hôtes connectés au réseau et effectuer des attaques d'ingénierie sociale pour recueillir encore plus d'informations. 
+### Tâche 1 : collecte des informations DNS à l'aide de l'utilitaire de ligne de commande nslookup et de l'outil en ligne
+nslookup est un utilitaire de ligne de commande d'administration réseau, généralement utilisé pour interroger le DNS afin d'obtenir un mappage de nom de domaine ou d'adresse IP ou pour tout autre enregistrement DNS spécifique. Cet utilitaire est disponible à la fois en tant qu'utilitaire de ligne de commande et application Web.
+
+Ici, nous allons effectuer la collecte d'informations DNS sur les organisations cibles à l'aide de l'utilitaire de ligne de commande nslookup et de l'application Web NSLOOKUP. 
+
+* https://gist.github.com/eguyd/b87528d0863bd59c0907e9cdc708b38e 
+* http://www.kloth.net/services/nslookup.php
+### Tâche 2 : effectuer une recherche DNS inversée à l'aide de la vérification de domaine IP inversée et de DNSRecon
+La recherche DNS est utilisée pour trouver les adresses IP pour un nom de domaine donné, et l'opération DNS inverse est effectuée pour obtenir le nom de domaine d'une adresse IP donnée.
+
+Ici, nous effectuerons une recherche DNS inversée à l'aide de l'outil de vérification inversée du domaine IP de votre signal pour trouver les autres domaines/sites qui partagent le même serveur Web que notre serveur cible.
+
+Ici, nous effectuerons également une recherche DNS inversée à l'aide de DNSRecon sur la plage IP afin de localiser un enregistrement DNS PTR pour ces adresses IP. 
+
+https://www.kali.org/tools/dnsrecon/
+https://www.yougetsignal.com/tools/web-sites-on-web-server/
+`dnsrecon -r  IP-range`
+
+## Atelier 8 : Réaliser une empreinte réseau 
+Avec l'adresse IP, le nom d'hôte et le domaine obtenus lors des étapes précédentes de collecte d'informations, en tant que pirate éthique professionnel, votre prochaine tâche consiste à effectuer une empreinte réseau pour collecter les informations liées au réseau d'une organisation cible telles que la plage de réseau, traceroute, TTL valeurs, etc. Ces informations vous aideront à créer une carte du réseau cible et à effectuer une attaque man-in-the-middle.
+### Tâche 1 : Localiser la plage réseau 
+Les informations sur la portée du réseau aident à créer une carte du réseau cible. À l'aide de la plage réseau, vous pouvez collecter des informations sur la structure du réseau et sur les machines actives des réseaux. En outre, cela aide également à identifier la topologie du réseau et à accéder au dispositif de contrôle et au système d'exploitation utilisés dans le réseau cible.
+
+Ici, nous allons localiser la portée du réseau à l'aide de l'outil de recherche de la base de données ARIN Whois
+
+https://www.arin.net/about/welcome/region
+
+### Tâche 2 : effectuer un traçage réseau sur des machines Windows et Linux 
+La route est le chemin parcouru par le paquet réseau entre la source et la destination. Le traçage réseau est un processus d'identification du chemin et des hôtes situés entre la source et la destination. Le traçage réseau fournit des informations critiques telles que l'adresse IP des hôtes situés entre la source et la destination, ce qui vous permet de cartographier la topologie du réseau de l'organisation. Traceroute peut être utilisé pour extraire des informations sur la topologie du réseau, les routeurs de confiance, les emplacements de pare-feu, etc.
+
+Ici, nous allons effectuer un traçage réseau en utilisant à la fois des machines Windows et Linux. 
+
+**Windows**
+`tracert /? `
+`tracert -h 5 www.certifiedhacker.com`
+
+**Linux**
+`traceroute www.certifiedhacker.com`
+Vous pouvez également utiliser d'autres outils de traceroute tels que VisualRoute (http://www.visualroute.com), Traceroute NG (https://www.solarwinds.com), etc. pour extraire des informations supplémentaires sur le réseau de l'organisation cible. 
+
+### Atelier 9 : Réaliser une empreinte à l'aide de divers outils d'empreinte 
+Scénario de laboratoire
+
+Les informations recueillies lors des étapes précédentes peuvent ne pas être suffisantes pour révéler les vulnérabilités potentielles de la cible. Il pourrait y avoir plus d'informations disponibles qui pourraient aider à trouver des failles dans la cible. En tant que pirate informatique éthique, vous devez rechercher autant d'informations que possible sur la cible à l'aide de divers outils. Cette activité de laboratoire montrera quelles autres informations vous pouvez extraire de la cible à l'aide de divers outils d'empreinte. 
+
+### Tâche 1 : Empreinte d'une cible à l'aide de Recon-ng
+https://www.blackhillsinfosec.com/wp-content/uploads/2019/11/recon-ng-5.x-cheat-sheet-Sheet1-1.pdf
+### Task 2: Footprinting a Target using Maltego
+Maltego est un outil d'empreinte utilisé pour recueillir un maximum d'informations à des fins de piratage éthique, de criminalistique informatique et de pentesting. Il fournit une bibliothèque de transformations pour découvrir des données provenant de sources ouvertes et visualise ces informations sous forme de graphique, adapté à l'analyse des liens et à l'exploration de données. Maltego vous fournit une interface graphique qui rend la visualisation de ces relations instantanée et précise, et permet même de voir les connexions cachées.
+
+Ici, nous rassemblerons une variété d'informations sur l'organisation cible utilisant Maltego. 
+https://docs.maltego.com/support/home
+### Tâche 3 : Empreinte d'une cible à l'aide d'OSRFramework 
+OSRFramework est un ensemble de bibliothèques utilisées pour effectuer des tâches Open Source Intelligence. Ils incluent des références à de nombreuses applications différentes liées à la vérification des noms d'utilisateur, aux recherches DNS, à la recherche de fuites d'informations, à la recherche approfondie sur le Web, à l'extraction d'expressions régulières et bien d'autres. Il fournit également un moyen de faire ces requêtes graphiquement ainsi que plusieurs interfaces avec lesquelles interagir, telles que OSRFConsole ou une interface Web. 
+
+https://github.com/i3visio/osrframework
+https://www.kali.org/tools/osrframework/
+
+`usufy.py -n [nom d'utilisateur ou nom de profil cible] -p [plate-forme cible] `
+`domainfy.py -n [Nom de domaine] -t all`
+
+* searchfy.py - Rassemble des informations sur les utilisateurs sur les pages de réseaux sociaux.
+* mailfy.py - Rassemble des informations sur les comptes de messagerie
+* phonefy.py - Vérifie l'existence d'une série de téléphones donnée
+* entify.py - Extrait les entités à l'aide d'expressions régulières à partir des URL fournies 
+
+### Tâche 4 : Empreinte d'une cible à l'aide de BillCipher
+BillCipher est un outil de collecte d'informations pour un site Web ou une adresse IP. À l'aide de cet outil, vous pouvez collecter des informations telles que la recherche DNS, la recherche Whois, la recherche GeoIP, la recherche de sous-réseau, le scanner de port, les liens de page, le transfert de zone, l'en-tête HTTP, etc. Ici, nous utiliserons l'outil BillCipher pour créer une URL de site Web cible. 
+
+https://github.com/bahatiphill/BillCipher
+Vous pouvez également utiliser des outils d'empreinte tels que Recon-Dog (https://github.com/s0md3v/ReconDog), Th3Inspector (https://github.com/Moham3dRiahi/Th3inspector), Raccoon (https://github.com), Orb (https:/ /github.com), etc. pour recueillir des informations supplémentaires liées à l'entreprise cible
+
+### Tâche 5 : Empreinte d'une cible à l'aide du cadre OSINT
+OSINT Framework est un cadre de collecte de renseignements open source qui aide les professionnels de la sécurité à effectuer une empreinte et une reconnaissance automatisées, des recherches OSINT et la collecte de renseignements. Il se concentre sur la collecte d'informations à partir d'outils ou de ressources gratuits. Ce cadre comprend une interface Web simple qui répertorie divers outils OSINT classés par catégorie et s'affiche sous la forme d'une arborescence OSINT sur l'interface Web.
+
+Le cadre OSINT comprend les indicateurs suivants avec les outils disponibles :
+
+    (T) - Indique un lien vers un outil qui doit être installé et exécuté localement
+    (D) - Google Dork
+    (R) - Nécessite une inscription
+    (M) - Indique une URL qui contient le terme de recherche et l'URL elle-même doit être modifiée manuellement
+
+Ici, nous utiliserons le cadre OSINT pour explorer les catégories d'empreinte et les outils associés. 
+https://osintframework.com/ 
+
+
+
+
+
+
+
