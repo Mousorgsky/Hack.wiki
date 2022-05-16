@@ -175,3 +175,55 @@ Ici, nous allons masquer les données à l'aide de l'outil de stéganographie Wh
 
 ### Tâche 5 : Stéganographie d'images avec OpenStego
 https://www.openstego.com/
+Les images sont des objets de couverture populaires utilisés pour la stéganographie. Dans la stéganographie d'images, l'utilisateur masque les informations dans des fichiers image de différents formats tels que .PNG, .JPG ou .BMP.
+
+OpenStego est un outil de stéganographie d'images qui cache des données à l'intérieur des images. Il s'agit d'une application basée sur Java qui prend en charge le cryptage des données par mot de passe pour une couche de sécurité supplémentaire. Il utilise l'algorithme DES pour le chiffrement des données, en conjonction avec le hachage MD5 pour dériver la clé DES du mot de passe fourni.
+
+Ici, nous allons montrer comment du texte peut être masqué dans une image à l'aide de l'outil OpenStego. 
+
+Vous pouvez également utiliser d'autres outils de stéganographie d'image tels que QuickStego (http://quickcrypto.com), SSuite Picsel https://www.ssuitesoft.com), CryptaPix (https://www.briggsoft.com) et gifshuffle ( http://www.darkside.com.au) pour effectuer une stéganographie d'image sur le système cible. 
+
+### Tâche 6 : Canaux cachés à l'aide de Covert_TCP
+
+Les réseaux utilisent des autorisations de contrôle d'accès au réseau pour autoriser ou refuser le trafic qui les traverse. Le tunneling est utilisé pour contourner les règles de contrôle d'accès des pare-feu, IDS, IPS et proxy Web pour autoriser certains trafics. Des canaux cachés peuvent être créés en insérant des données dans les champs inutilisés des en-têtes de protocole. Il existe de nombreux champs inutilisés ou mal utilisés dans TCP ou IP sur lesquels des données peuvent être envoyées pour contourner les pare-feu.
+
+Le programme Covert_TCP manipule l'en-tête TCP/IP des paquets de données pour envoyer un fichier un octet à la fois depuis n'importe quel hôte vers une destination. Il peut agir comme un serveur ainsi que comme un client et peut être utilisé pour cacher les données transmises à l'intérieur d'un en-tête IP. Ceci est utile pour contourner les pare-feu et envoyer des données avec des paquets d'apparence légitime qui ne contiennent aucune donnée à analyser par les renifleurs.
+
+Un hacker éthique professionnel ou un testeur de stylo doit comprendre comment transporter le trafic secret à l'intérieur des champs inutilisés des en-têtes TCP et IP.
+
+Ici, nous allons utiliser Covert_TCP pour créer un canal secret entre les deux machines. 
+
+## Atelier 4 : Effacer les journaux pour masquer les preuves de compromission 
+Dans les ateliers précédents, vous avez vu différentes étapes suivies par les attaquants au cours du cycle de vie du piratage du système. Ils commencent par accéder au système, augmenter les privilèges, exécuter des applications malveillantes et masquer des fichiers. Cependant, pour conserver plus longtemps leur accès au système cible et éviter d'être détectés, ils doivent effacer toute trace de leur intrusion. Il est également essentiel d'éviter un traçage et d'éventuelles poursuites pour piratage.
+
+La dernière étape d'un hacker éthique professionnel et d'un testeur d'intrusion dans le piratage du système consiste à supprimer toutes les pistes ou traces d'intrusion résultantes sur le système cible. L'une des principales techniques pour atteindre cet objectif consiste à manipuler, désactiver ou effacer les journaux système. Une fois que vous avez accès au système cible, vous pouvez utiliser les utilitaires système intégrés pour désactiver ou altérer les mécanismes de journalisation et d'audit du système cible.
+
+Cet atelier montrera comment les journaux système peuvent être effacés, manipulés, désactivés ou effacés à l'aide de différentes méthodes. 
+
+**Présentation de la suppression des journaux**
+
+Pour ne pas être détectés, les intrus doivent effacer toute preuve de compromission de la sécurité du système. Pour ce faire, ils peuvent modifier ou supprimer des journaux dans le système à l'aide de certains utilitaires d'effacement des journaux, supprimant ainsi toute preuve de leur présence.
+
+Les différentes techniques utilisées pour effacer les preuves de compromission de la sécurité sont les suivantes :
+
+    **Désactiver l'audit**  : désactive les fonctionnalités d'audit du système cible
+    **Clearing Logs** : efface et supprime les entrées du journal système correspondant aux activités de compromis de sécurité
+   ** Manipulation des journaux ** : manipulez les journaux de manière à ce qu'un intrus ne soit pas pris dans des actions illégales
+  **  réseau **: utilisez des techniques telles que les shells HTTP inversés, les tunnels ICMP inversés, le tunneling DNS et les paramètres TCP pour couvrir les pistes sur le réseau.
+    **pistes sur le système d'exploitation**  : utilisez les flux NTFS pour masquer et couvrir les fichiers malveillants dans le système cible
+    **Suppression de fichiers**  : utilisez des outils de ligne de commande tels que Cipher.exe pour supprimer les données et empêcher leur récupération future.
+    **Désactivation de la fonctionnalité Windows**  : désactivez les fonctionnalités Windows telles que l'horodatage du dernier accès, l'hibernation, la mémoire virtuelle et les points de restauration du système pour couvrir les pistes
+
+### Tâche 1 : Afficher, activer et effacer les stratégies d'audit à l'aide d'Auditpol
+Auditpol.exe est l'utilitaire de ligne de commande permettant de modifier les paramètres de sécurité d'audit au niveau des catégories et des sous-catégories. Vous pouvez utiliser Auditpol pour activer ou désactiver l'audit de sécurité sur des systèmes locaux ou distants et pour ajuster les critères d'audit pour différentes catégories d'événements de sécurité.
+
+En temps réel, dès que les intrus obtiennent des privilèges administratifs, ils désactivent l'audit à l'aide de auditpol.exe. Une fois leur mission terminée, ils réactivent l'audit en utilisant le même outil (audit.exe).
+
+Ici, nous utiliserons Auditpol pour afficher, activer et effacer les politiques d'audit. 
+
+### Tâche 2 : Effacer les journaux de la machine Windows à l'aide de divers utilitaires 
+Le fichier journal du système contient des événements consignés par les composants du système d'exploitation. Ces événements sont souvent prédéterminés par le système d'exploitation lui-même. Les fichiers journaux du système peuvent contenir des informations sur les modifications de périphérique, les pilotes de périphérique, les modifications du système, les événements, les opérations et d'autres modifications.
+
+Divers utilitaires Windows peuvent être utilisés pour effacer les journaux système, tels que Clear_Event_Viewer_Logs.bat, wevtutil et Cipher. Ici, nous utiliserons ces utilitaires pour effacer les journaux de la machine Windows. 
+
+### Tâche 3 : Effacer les journaux des machines Linux à l'aide du shell BASH
