@@ -227,3 +227,33 @@ Le fichier journal du système contient des événements consignés par les comp
 Divers utilitaires Windows peuvent être utilisés pour effacer les journaux système, tels que Clear_Event_Viewer_Logs.bat, wevtutil et Cipher. Ici, nous utiliserons ces utilitaires pour effacer les journaux de la machine Windows. 
 
 ### Tâche 3 : Effacer les journaux des machines Linux à l'aide du shell BASH
+Le BASH ou Bourne Again Shell est un shell compatible sh qui stocke l'historique des commandes dans un fichier appelé bash history. Vous pouvez afficher l'historique des commandes enregistrées à l'aide de la commande more ~/.bash_history. Cette fonctionnalité de BASH est un problème pour les pirates, car les enquêteurs pourraient utiliser le fichier bash_history pour suivre l'origine d'une attaque et connaître les commandes exactes utilisées par l'intrus pour compromettre le système.
+
+Ici, nous allons effacer les journaux d'événements de la machine Linux à l'aide du shell BASH. 
+
+_Tapez export HISTSIZE=0 et appuyez sur Entrée pour empêcher le shell BASH d'enregistrer l'historique.
+
+    HISTSIZE : détermine le nombre de commandes à enregistrer, qui sera mis à 0.
+_
+
+_history -c et appuyez sur Entrée pour effacer l'historique stocké.
+
+    Cette commande est une alternative efficace à la commande de désactivation de l'historique ; avec history -c , vous avez la possibilité de réécrire ou de revoir les commandes utilisées précédemment.
+_
+
+_ vous pouvez également utiliser la history -w pour supprimer l'historique du shell actuel, sans affecter l'historique des commandes des autres shells. _
+
+_Tapez shred ~/.bash_history et appuyez sur Entrée pour broyer le fichier historique, rendant son contenu illisible.
+
+    Cette commande est utile dans les cas où un enquêteur localise le fichier ; à cause de cette commande, ils ne pourraient pas lire le contenu du fichier historique.
+_
+
+_Vous pouvez utiliser toutes les commandes mentionnées ci-dessus dans une seule commande en lançant shred ~/.bash_history && cat /dev/null > .bash_history && history -c && exit . _
+
+### Tâche 4 : Effacer les journaux de la machine Windows à l'aide de CCleaner 
+
+CCleaner est un outil d'optimisation, de confidentialité et de nettoyage du système. Il vous permet de supprimer les fichiers inutilisés et de nettoyer les traces des détails de navigation Internet du PC cible. Avec cet outil, vous pouvez très facilement effacer vos traces.
+
+Ici, nous allons utiliser CCleaner pour effacer les journaux système de la machine Windows. 
+
+Vous pouvez également utiliser d'autres outils de couverture de piste tels que DBAN (https://dban.org), Privacy Eraser (https://www.cybertronsoft.com), Wipe (https://privacyroot.com) et BleachBit ( https://www.bleachbit.org) pour effacer les journaux sur la machine cible. 
