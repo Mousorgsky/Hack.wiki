@@ -36,6 +36,19 @@ arpspoof redirige les paquets d'un hôte cible (ou de tous les hôtes) sur le LA
 Grâce à la commande ci-dessus, le système hôte informe le système cible ( 10.10.10.10 ) qu'il s'agit du point d'accès ( 10.10.10.1 ). 
 
 ## Tâche 4 : Effectuez une attaque de type Man-in-the-Middle (MITM) à l'aide de Caïn et Abel 
+![image](https://user-images.githubusercontent.com/66558590/170920921-f43610cd-0bc5-4b94-83c7-919573949108.png)
+![image](https://user-images.githubusercontent.com/66558590/170920936-f0d352f1-fc12-46b1-b8ab-f6225441aed1.png)
+![image](https://user-images.githubusercontent.com/66558590/170920945-482ebcd5-df48-4d08-be4b-a2799dde7c7f.png)
+![image](https://user-images.githubusercontent.com/66558590/170920956-19f06cd1-4126-4a69-b770-bca3417ccbd6.png)
+![image](https://user-images.githubusercontent.com/66558590/170920965-eaca7a67-70bc-462e-89a1-b1f4839d1db8.png)
+![image](https://user-images.githubusercontent.com/66558590/170920976-eaa464d6-237f-4d58-93c7-10533755606d.png)
+![image](https://user-images.githubusercontent.com/66558590/170920996-a4921083-21e6-4e46-bba4-9b30fe16085e.png)
+![image](https://user-images.githubusercontent.com/66558590/170921008-3a011b5a-932e-4593-a324-2c635370d5ed.png)
+![image](https://user-images.githubusercontent.com/66558590/170921027-5445219c-fdff-464f-8217-0bbb85072a87.png)
+![image](https://user-images.githubusercontent.com/66558590/170921039-c3d9edb5-2080-4fb9-9dd6-d13d7c03aaff.png)
+![image](https://user-images.githubusercontent.com/66558590/170921056-9c1c4788-844e-431b-95e7-338767e082c0.png)
+![image](https://user-images.githubusercontent.com/66558590/170921087-d5aab4b7-48d7-497d-ad86-1e6df5c4f3e3.png)
+
 https://gbhackers.com/man-in-the-middle-attack-with-cain-and-abel-tool/
 
 ## Tâche 5 : usurper une adresse MAC à l'aide de TMAC et SMAC 
