@@ -266,6 +266,7 @@ Le cadre OSINT comprend les indicateurs suivants avec les outils disponibles :
     (M) - Indique une URL qui contient le terme de recherche et l'URL elle-même doit être modifiée manuellement
 
 Ici, nous utiliserons le cadre OSINT pour explorer les catégories d'empreinte et les outils associés. 
+
 https://osintframework.com/ 
 
 
