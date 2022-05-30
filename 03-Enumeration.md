@@ -191,7 +191,7 @@ Ici, nous utiliserons Advanced IP Scanner pour énumérer les ressources réseau
 
 https://www.advanced-ip-scanner.com/fr/
 
-Tâche 3 : Énumérer les informations des hôtes Windows et Samba à l'aide d'Enum4linux
+### Tâche 3 : Énumérer les informations des hôtes Windows et Samba à l'aide d'Enum4linux
 Enum4linux est un outil pour énumérer les informations des systèmes Windows et Samba. Il est utilisé pour l'énumération des partages, la récupération de la politique de mot de passe, l'identification des systèmes d'exploitation distants, la détection si les hôtes se trouvent dans un groupe de travail ou un domaine, la liste des utilisateurs sur les hôtes, la liste des informations d'appartenance à un groupe, etc.
 
 Ici, nous allons utiliser Enum4Linux pour effectuer une énumération sur un hôte Windows et un hôte Samba. 
