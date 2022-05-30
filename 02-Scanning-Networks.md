@@ -16,30 +16,41 @@ Nmap est un utilitaire utilisé pour la découverte du réseau, l'administration
 
 Ici, nous utiliserons Nmap pour découvrir une liste d'hôtes en direct dans le réseau cible. Nous pouvons utiliser Nmap pour analyser les hôtes actifs du réseau cible à l'aide de diverses techniques de découverte d'hôtes telles que l'analyse ping ARP, l'analyse ping UDP, l'analyse ping ICMP ECHO, le balayage ping ICMP ECHO, etc. 
 ` nmap -sn -PR [Target IP Address]`
+
 _-sn : désactive l'analyse des ports et -PR : effectue une analyse ping ARP.L'analyse ping ARP sonde la demande ARP à l'hôte cible ; une réponse ARP signifie que l'hôte est actif._
 
 `nmap -sn -PU [Target IP Address] `
+
 _-PU : effectue l'analyse ping UDP._
+
 _L'analyse ping UDP envoie des paquets UDP à l'hôte cible ; une réponse UDP signifie que l'hôte est actif. Si l'hôte cible est hors ligne ou inaccessible, divers messages d'erreur tels que "hôte/réseau inaccessible" ou "TTL dépassé" peuvent être renvoyés._
 
 `nmap -sn -PE [Target IP Address]`
+
 _-PE : effectue l'analyse ping ICMP ECHO._
+
  _L'analyse ping ICMP ECHO implique l'envoi de requêtes ICMP ECHO à un hôte. Si l'hôte cible est actif, il renverra une réponse ICMP ECHO. Cette analyse est utile pour localiser les périphériques actifs ou déterminer si l'ICMP traverse un pare-feu._
 
 `nmap -sn -PE [Plage cible d'adresses IP]`
+
 _Le balayage ping ICMP ECHO est utilisé pour déterminer les hôtes actifs à partir d'une plage d'adresses IP en envoyant des demandes ICMP ECHO à plusieurs hôtes. Si un hôte est actif, il renverra une réponse ICMP ECHO._ 
+
 Scan ping d'horodatage ICMP
 
 `nmap -sn -PP [adresse IP cible]`
+
 _Balayage ping du masque d'adresse ICMP_
 
 `nmap -sn -PM [adresse IP cible]`
+
 _TCP SYN Ping Scan : Cette technique envoie des paquets TCP SYN vides à l'hôte cible, la réponse ACK signifie que l'hôte est actif._
 
 `nmap -sn -PS [adresse IP cible]`
+
 _TCP ACK Ping Scan : cette technique envoie des paquets TCP ACK vides à l'hôte cible ; une réponse RST signifie que l'hôte est actif._
 
 `nmap -sn -PA [adresse IP cible]`
+
 _IP Protocol Ping Scan : Cette technique envoie différents paquets de sonde de différents protocoles IP à l'hôte cible, toute réponse de n'importe quelle sonde indique qu'un hôte est actif._
 
 https://nmap.org/man/fr/
@@ -47,10 +58,12 @@ https://nmap.org/man/fr/
 ### Tâche 2 : Effectuez la découverte de l'hôte à l'aide d'Angry IP Scanner 
 Angry IP Scanner est un scanner de réseau open source et multiplateforme conçu pour analyser les adresses IP ainsi que les ports. Il envoie simplement un ping à chaque adresse IP pour vérifier si elle est active ; puis, éventuellement en résolvant son nom d'hôte, détermine l'adresse MAC, analyse les ports, etc. La quantité de données collectées sur chaque hôte peut être étendue avec des plugins.
 
-Ici, nous utiliserons l'outil Angry IP Scanner pour découvrir les hôtes actifs dans le réseau cible. 
+Ici, nous utiliserons l'outil Angry IP Scanner pour découvrir les hôtes actifs dans le réseau cible.
+ 
 https://angryip.org/
 
-Vous pouvez également utiliser d'autres outils de balayage de ping tels que SolarWinds Engineer's Toolset (https://www.solarwinds.com), NetScanTools Pro (https://www.netscantools.com), Colasoft Ping Tool (https://www.colasoft .com), Visual Ping Tester (http://www.pingtester.net) et OpUtils (https://www.manageengine.com) pour découvrir les hôtes actifs dans le réseau cible. 
+Vous pouvez également utiliser d'autres outils de balayage de ping tels que SolarWinds Engineer's Toolset (https://www.solarwinds.com), NetScanTools Pro (https://www.netscantools.com), Colasoft Ping Tool (https://www.colasoft .com), Visual Ping Tester (http://www.pingtester.net) et OpUtils (https://www.manageengine.com) pour découvrir les hôtes actifs dans le réseau cible.
+ 
 ## Atelier 2 : Effectuer la découverte de ports et de services 
 En tant que hacker éthique professionnel ou pentester, la prochaine étape après la découverte des hôtes actifs dans le réseau cible consiste à rechercher les ports ouverts et les services exécutés sur les adresses IP cibles du réseau cible. Cette découverte des ports et des services ouverts peut être effectuée à l'aide de divers outils et techniques d'analyse de ports.
 
@@ -71,30 +84,39 @@ Nmap est livré avec divers scripts intégrés qui peuvent être utilisés lors 
 
 Ici, nous utiliserons Nmap pour découvrir les ports ouverts et les services exécutés sur les hôtes actifs du réseau cible. 
 `nmap -sT -v [Target IP Address] `
+
 -sT : effectue le TCP connect/full open scan et -v : active la sortie détaillée (inclut tous les hôtes et ports dans la sortie).
+
 _L'analyse de connexion TCP effectue une prise de contact à trois avec la machine cible. Dans la prise de contact à trois voies TCP, le client envoie un paquet SYN, que le destinataire accuse réception avec le paquet SYN+ACK. À son tour, le client accuse réception du paquet SYN+ACK avec un paquet ACK pour terminer la connexion. Une fois la poignée de main terminée, le client envoie un paquet RST pour mettre fin à la connexion._
 
 `nmap -sS -v [Target IP Address]`
+
 -sS : effectue le scan furtif/TCP semi-ouvert et -v : active la sortie détaillée (inclut tous les hôtes et ports dans la sortie).
+
 L'analyse furtive consiste à réinitialiser brusquement la connexion TCP entre le client et le serveur avant la fin des signaux de prise de contact à trois voies, et donc à laisser la connexion à moitié ouverte. Cette technique d'analyse peut être utilisée pour contourner les règles de pare-feu, les mécanismes de journalisation et se cacher sous le trafic réseau. 
 
 `nmap -sX -v [Target IP Address]`
+
 -sX : effectue l'analyse de Noël et -v : active la sortie détaillée (inclut tous les hôtes et ports dans la sortie).
+
 L'analyse Xmas envoie une trame TCP à un système cible avec les indicateurs FIN, URG et PUSH définis. Si la cible a ouvert le port, vous ne recevrez aucune réponse du système cible. Si la cible a fermé le port, vous recevrez une réponse du système cible avec un RST.
 
 `nmap -sM -v [Target IP Address]`
+
 -sM : effectue l'analyse TCP Maimon et -v : active la sortie détaillée (inclut tous les hôtes et ports dans la sortie).
+
 Dans l'analyse TCP Maimon, une sonde FIN/ACK est envoyée à la cible ; s'il n'y a pas de réponse, le port est ouvert|filtré, mais si le paquet RST est envoyé en réponse, le port est fermé. 
 
 `nmap -sA -v [Target IP Address]`
+
 -sA : effectue l'analyse de la sonde du drapeau ACK et -v : active la sortie détaillée (inclut tous les hôtes et ports dans la sortie).
 Le balayage de sonde d'indicateur ACK envoie un paquet de sonde ACK avec un numéro de séquence aléatoire ; aucune réponse implique que le port est filtré (un pare-feu avec état est présent) et une réponse RST signifie que le port n'est pas filtré. 
 
 nmap -sU -v [Target IP Address]
+
 -sU : effectue l'analyse UDP et -v : active la sortie détaillée (inclut tous les hôtes et ports dans la sortie).
+
 L'analyse UDP utilise le protocole UDP au lieu de TCP. Il n'y a pas de poignée de main à trois pour l'analyse UDP. Il envoie des paquets UDP à l'hôte cible ; aucune réponse signifie que le port est ouvert. Si le port est fermé, un message ICMP port inaccessible est reçu. 
-
-
 
     Analyse d'en-tête IDLE/IPID : Une méthode d'analyse de port TCP qui peut être utilisée pour envoyer une adresse source usurpée à un ordinateur afin de découvrir quels services sont disponibles.
 
@@ -109,10 +131,12 @@ L'analyse UDP utilise le protocole UDP au lieu de TCP. Il n'y a pas de poignée 
     `nmap -sZ -v [adresse IP cible]` 
 
 `nmap -sV [Target IP Address]`
+
 -sV : détecte les versions de service.
 La détection de version de service vous aide à obtenir des informations sur les services en cours d'exécution et leurs versions sur un système cible. L'obtention d'un numéro de version de service précis vous permet de déterminer les exploits auxquels le système cible est vulnérable.
 
 `nmap -A [Sous-réseau cible]`
+
 -A : active l'analyse agressive. L'option d'analyse agressive prend en charge la détection du système d'exploitation (-O), l'analyse de version (-sV), l'analyse de script (-sC) et le traceroute (--traceroute). Vous ne devez pas utiliser -A contre les réseaux cibles sans autorisation.
 
 ### Tâche 4 : Explorer diverses techniques de numérisation réseau à l'aide de Hping3
@@ -120,18 +144,22 @@ Hping2/Hping3 est un outil d'analyse de réseau et de création de paquets orien
 
 Ici, nous utiliserons Hping3 pour découvrir les ports ouverts et les services exécutés sur les hôtes actifs du réseau cible. 
 `hping3 -A [Target IP Address] -p 80 -c 5`
+
 Dans cette commande, -A spécifie la définition de l'indicateur ACK, -p spécifie le port à analyser (ici, 80 ) et -c spécifie le nombre de paquets (ici, 5 ).
 L'analyse ACK envoie un paquet de sonde ACK à l'hôte cible ; aucune réponse signifie que le port est filtré. Si une réponse RST revient, cela signifie que le port est fermé. 
 
 `hping3 -8 0-100 -S [Target IP Address] -V `
+
 Dans cette commande, -8 spécifie un mode de scan, -p spécifie la plage de ports à scanner (ici, 0-100 ) et -V spécifie le mode verbeux.
 L'analyse SYN traite principalement de trois des drapeaux : SYN, ACK et RST. Vous pouvez utiliser ces trois indicateurs pour collecter des informations illégales à partir de serveurs pendant le processus d'énumération. 
 
 `hping3 -F -P -U [Target IP Address] -p 80 -c 5 `
+
 Dans cette commande, -F spécifie la définition de l'indicateur FIN, -P spécifie la définition de l'indicateur PUSH, -U spécifie la définition de l'indicateur URG, -c spécifie le nombre de paquets (ici, 5 ) et -p spécifie le port à scanner ( ici, 80 ).
 FIN, PUSH et URG analysent le port sur l'adresse IP cible. Si un port est ouvert sur la cible, vous recevrez une réponse. Si le port est fermé, Hping renverra une réponse RST. 
 
 `hping3 --scan 0-100 -S [Target IP Address] `
+
 Dans cette commande, --scan spécifie la plage de ports à analyser, 0-100 spécifie la plage de ports à analyser et -S spécifie la définition de l'indicateur SYN.
 Dans le scan TCP furtif, les paquets TCP sont envoyés à l'hôte cible ; si une réponse SYN+ACK est reçue, cela indique que les ports sont ouverts. 
 
@@ -173,13 +201,17 @@ Nmap, avec Nmap Script Engine (NSE), peut extraire des informations précieuses 
 Ici, nous utiliserons Nmap pour effectuer la découverte du système d'exploitation à l'aide du paramètre -A, du paramètre -O et de NSE. 
 
 `nmap -A [Target IP Address]`
+
 -A : pour effectuer un scan agressif.
+
 _L'analyse prend environ 10 minutes._
 
 `nmap -O [Target IP Address] `
+
 -O : effectue la découverte du système d'exploitation.
 
 `nmap --script smb-os-discovery.nse [Target IP Address] `
+
 --script : spécifie le script personnalisé et smb-os-discovery.nse : tente de déterminer le système d'exploitation, le nom de l'ordinateur, le domaine, le groupe de travail et l'heure actuelle via le protocole SMB (ports 445 ou 139).
 
 ### Tâche 3 : Effectuer la découverte du système d'exploitation à l'aide de Unicornscan
@@ -188,6 +220,7 @@ Unicornscan est un outil de collecte et de reconnaissance d'informations réseau
 Ici, nous utiliserons l'outil Unicornscan pour effectuer la découverte du système d'exploitation sur le système cible. 
 
 `unicornscan [Target IP Address] -Iv`
+
 Dans cette commande, -I spécifie un mode immédiat et v spécifie un mode verbeux.
 
 ## Atelier 4 : Analyser au-delà de l'IDS et du pare-feu 
@@ -200,14 +233,23 @@ Un système de détection d'intrusion (IDS) et un pare-feu sont les mécanismes 
 Techniques pour échapper à IDS/pare-feu :
 
     Fragmentation de paquets  : envoyez des paquets de sonde fragmentés à la cible prévue, qui les réassemble après avoir reçu tous les fragments
+
     Routage source : Spécifie le chemin de routage pour que le paquet malformé atteigne la cible prévue
+
     Manipulation du port source : manipulez le port source réel avec le port source commun pour échapper à l'IDS/au pare-feu
+
     adresse IP : génère ou spécifie manuellement les adresses IP des leurres afin que l'IDS/le pare-feu ne puisse pas déterminer l'adresse IP réelle
+
     adresse IP  : modifiez les adresses IP sources afin que l'attaque semble provenir de quelqu'un d'autre
+
     Création de paquets personnalisés  : envoyez des paquets personnalisés pour analyser la cible visée au-delà des pare-feu
+
     Randomisation de l'ordre des hôtes  : Analysez le nombre d'hôtes dans le réseau cible dans un ordre aléatoire pour analyser la cible prévue qui se trouve au-delà du pare-feu
+
     Envoi de sommes de contrôle incorrectes : envoyez les paquets avec des sommes de contrôle TCP/UPD incorrectes ou erronées à la cible prévue
+
     Serveurs proxy  : utilisez une chaîne de serveurs proxy pour masquer la source réelle d'une analyse et contourner certaines restrictions IDS/pare-feu
+
     Anonymiseurs  : utilisez des anonymiseurs qui leur permettent de contourner les censeurs d'Internet et d'échapper à certaines règles d'IDS et de pare-feu
 
 ### Tâche 1 : analysez au-delà de l'IDS/du pare-feu à l'aide de diverses techniques d'évasion 
@@ -216,18 +258,23 @@ Nmap offre de nombreuses fonctionnalités pour aider à comprendre les réseaux 
 Ici, nous utiliserons Nmap pour échapper à IDS/pare-feu en utilisant diverses techniques telles que la fragmentation de paquets, la manipulation de port source, le MTU et le leurre d'adresse IP. 
 
 `nmap -f [Target IP Address]`
+
 -f est utilisé pour diviser le paquet IP en petits paquets de fragments.
+
 La fragmentation des paquets fait référence à la division d'un paquet de sonde en plusieurs paquets plus petits (fragments) lors de son envoi vers un réseau. Lorsque ces paquets atteignent un hôte, les IDS et les pare-feu derrière l'hôte les mettent généralement tous en file d'attente et les traitent un par un. Cependant, étant donné que cette méthode de traitement implique une plus grande consommation de CPU ainsi que des ressources réseau, la configuration de la plupart des IDS lui fait ignorer les paquets fragmentés lors des analyses de port.
 
 `nmap -g 80 [Target IP Address]`
+
 Dans cette commande, vous pouvez utiliser l' -g ou --source-port pour effectuer la manipulation du port source.
 La manipulation du port source fait référence à la manipulation des numéros de port réels avec des numéros de port communs pour échapper à l'IDS/au pare-feu : ceci est utile lorsque le pare-feu est configuré pour autoriser les paquets provenant de ports bien connus comme HTTP, DNS, FTP, etc. 
 
 `nmap -mtu 8 [Target IP Address]`
+
 Dans cette commande, -mtu : spécifie le nombre de Maximum Transmission Unit (MTU) (ici, 8 octets de paquets).
 En utilisant MTU, des paquets plus petits sont transmis au lieu d'envoyer un paquet complet à la fois. Cette technique évite le mécanisme de filtrage et de détection activé dans la machine cible.
 
 ` nmap -D RND:10 [Target IP Address]`
+
 Dans cette commande, -D : effectue un scan leurre et RND : génère une adresse IP aléatoire et non réservée.
 
 ### Tâche 2 : Créer des paquets personnalisés à l'aide de Colasoft Packet Builder pour analyser au-delà de l'IDS/du pare-feu 
@@ -243,12 +290,15 @@ Hping3 est un programme scriptable qui utilise le langage TCL, dans lequel les p
 Ici, nous utiliserons Hping3 pour créer des paquets UDP et TCP personnalisés afin d'échapper à l'IDS/au pare-feu du réseau cible. 
 
 `hping3 [Target IP Address] --udp --rand-source --data 500`
+
 Ici, --udp spécifie l'envoi des paquets UDP à l'hôte cible, --rand-source active le mode source aléatoire et --data spécifie la taille du corps du paquet.
 
 ` hping3 -S [Adresse IP cible] -p 80 -c 5`
+
 Ici, -S spécifie la requête TCP SYN sur la machine cible, -p spécifie l'affectation du port pour envoyer le trafic et -c est le nombre de paquets envoyés à la machine cible.
 
 `hping3 [Target IP Address] --flood`
+
 --flood : effectue l'inondation TCP.
 
 ### Tâche 4 : créer des paquets personnalisés à l'aide de Nmap pour analyser au-delà de l'IDS/du pare-feu 
@@ -257,18 +307,23 @@ Nmap est un outil d'analyse de réseau qui peut être utilisé pour envoyer des 
 Ici, nous utiliserons Nmap pour effectuer diverses techniques d'analyse telles que l'ajout de données binaires personnalisées, l'ajout d'une chaîne personnalisée, l'ajout de données aléatoires, la randomisation de l'ordre des hôtes et l'envoi de mauvaises sommes de contrôle pour analyser l'hôte cible au-delà de l'IDS/du pare-feu. 
 
 `nmap [Target IP Address] --data 0xdeadbeef `
+
 Nmap utilise --data [chaîne hexadécimale] (ici, 0xdeadbeef ) pour envoyer les données binaires (o et 1) en tant que charges utiles dans les paquets envoyés pour analyser au-delà des pare-feu.
 
 `nmap [Target IP Address] --data-string « Ph34r my l33t skills »`
+
 Nmap utilise --data-string [string] (ici, " Ph34r my l33t skills ") pour envoyer une chaîne régulière en tant que charges utiles dans les paquets envoyés à la machine cible pour une analyse au-delà du pare-feu.
 
 ` nmap --data-length 5 [Target IP Address]`
+
 Nmap utilise --data-length [len] (ici, 5 ) pour ajouter le nombre d'octets de données aléatoires à la plupart des paquets envoyés sans aucune charge utile spécifique au protocole.
 
 `nmap --randomize-hosts [Target IP Address]`
+
 Nmap utilise --randomize-hosts pour analyser le nombre d'hôtes dans le réseau cible dans un ordre aléatoire afin d'analyser la cible prévue qui se trouve au-delà du pare-feu.
 
 `nmap --badsum [Target IP Address]`
+
 Nmap utilise --badsum pour envoyer les paquets avec des sommes de contrôle TCP/UPD incorrectes ou fausses à la cible prévue afin d'éviter certains ensembles de règles de pare-feu.
 
 Vous pouvez également utiliser d'autres outils de création de paquets tels que NetScanTools Pro (https://www.netscantools.com), Ostinato (https://www.ostinato.org) et WAN Killer (https://www.solarwinds.com ) pour créer des paquets personnalisés afin d'échapper aux mécanismes de sécurité.
@@ -294,7 +349,7 @@ Vous pouvez également utiliser d'autres outils de découverte de réseau tels q
 
 Les informations obtenues dans les étapes précédentes peuvent être insuffisantes pour révéler les vulnérabilités potentielles du réseau cible : il peut y avoir plus d'informations disponibles qui pourraient aider à trouver des failles dans le réseau cible. En tant que pirate informatique éthique et testeur de plumes, vous devez rechercher autant d'informations que possible sur les systèmes du réseau cible en utilisant divers outils d'analyse du réseau en cas de besoin. Ce laboratoire démontrera d'autres techniques/commandes/méthodes qui peuvent vous aider à extraire des informations sur les systèmes du réseau cible à l'aide de divers outils d'analyse.
 
-Tâche 1 : Analyser un réseau cible à l'aide de Metasploit
+### Tâche 1 : Analyser un réseau cible à l'aide de Metasploit
 Metasploit Framework est un outil qui fournit des informations sur les vulnérabilités de sécurité du système de l'organisation cible et facilite les tests d'intrusion et le développement de signatures IDS. Il facilite les tâches des attaquants, des auteurs d'exploit et des auteurs de charge utile. Un avantage majeur du framework est l'approche modulaire, c'est-à-dire qu'il permet la combinaison de n'importe quel exploit avec n'importe quelle charge utile.
 
 Ici, nous utiliserons Metasploit pour découvrir les hôtes actifs, les ports ouverts, les services en cours d'exécution et les détails du système d'exploitation des systèmes présents dans le réseau cible. 
